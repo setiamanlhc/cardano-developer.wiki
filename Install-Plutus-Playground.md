@@ -26,10 +26,24 @@ variables are set, either log in again, or type
 Check if an entry is added in ~/.profile
 ```
 nano ~/.profile
-``
+```
 
 Next we will add IOG's caches to Nix to speed up our development significantly by using their build artifacts. This is very important and means the difference between 3+ hours and less than 10 minutes!
 
+....
+##Check out Week01 Plutus code
+Find the tag of the Week01 in the cabal.project below.
+https://github.com/input-output-hk/plutus-pioneer-program/blob/main/code/week01/cabal.project
+
+tag: ea0ca4e9f9821a9dbfc5255fa0f42b6f2b3887c4
+
+Checkout Week01 code and built it. 
 ```
+git checkout ea0ca4e9f9821a9dbfc5255fa0f42b6f2b3887c4
+nix build -f default.nix plutus.haskell.packages.plutus-core
+```
+Follow the instruction from lecturer note week1
+https://docs.plutus-community.com/docs/lectures/Lecture1.html
+
 
 
