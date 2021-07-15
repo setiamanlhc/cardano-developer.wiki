@@ -45,5 +45,20 @@ nix build -f default.nix plutus.haskell.packages.plutus-core
 Follow the instruction from lecturer note week1
 https://docs.plutus-community.com/docs/lectures/Lecture1.html
 
+Running Plutus Playground Manually. Open 2 Terminal Window.
 
+Terminal Window 1
+```
+cd plutus
+nix-shell
+cd plutus-playground-server
+plutus-playground-server
+```
 
+Terminal Window 2
+```
+cd plutus
+nix-shell
+cd plutus-playground-client
+npm run start
+```
